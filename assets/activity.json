@@ -1,6 +1,6 @@
 {
   "user": "Shakhzodmir",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "scope": "Public repositories excluding forks; GitHub contribution calendar",
   "days": [
     [
@@ -1470,12 +1470,16 @@
     [
       "2026-12-08",
       2
+    ],
+    [
+      "2026-12-09",
+      1
     ]
   ],
   "languages": [
     [
       "JavaScript",
-      6961008
+      7121190
     ],
     [
       "Lua",
@@ -1490,12 +1494,12 @@
       1677130
     ],
     [
-      "HTML",
-      1295129
+      "CSS",
+      1304465
     ],
     [
-      "CSS",
-      1170145
+      "HTML",
+      1299896
     ],
     [
       "Go",
