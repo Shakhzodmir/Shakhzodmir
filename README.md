@@ -50,8 +50,27 @@ Try a grocery marketplace, build a lunch order or explore a language course. The
 
 I’m an **Assistant Manager** on the development team at AI G-Payments and a **Convergence Design** graduate student at Inha University. I speak Uzbek and Russian natively, use English at work and hold TOPIK level 4 in Korean.
 
-**Design** · Figma, Illustrator, Photoshop, After Effects, Blender<br>
-**Development** · TypeScript, React, Next.js, Tailwind CSS, Node.js, Supabase, Firebase, Cloudflare, Python, C++, Lua, Defold, Android Studio
+## Toolkit
+
+<img src="./assets/toolkit.svg" width="100%" alt="Design: Figma, Illustrator, Photoshop, After Effects, Blender. Code: TypeScript, React, Next.js, Tailwind, Node.js, Supabase, Firebase, Cloudflare, Lua, Defold, Python, C++, Android Studio.">
+
+**What I make:** web and mobile interfaces · design systems · brand identities · motion graphics · products that work beyond the mockup.
+
+### 🎨 Design
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae,blender&theme=dark" alt="Figma, Illustrator, Photoshop, After Effects, Blender">
+</p>
+
+UI/UX for web and mobile · brand identity and logo · motion graphics · [Behance portfolio](https://www.behance.net/gallery/246919799/Portfolio)
+
+### 🛠️ Code
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind">
+<br>
+<img src="https://skillicons.dev/icons?i=supabase,firebase,cloudflare,androidstudio,py,cpp,git,vscode&theme=dark" alt="Supabase, Firebase, Cloudflare, Android Studio, Python, C++, Git, VS Code">
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/designer-snake-dark.svg">
