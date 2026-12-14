@@ -1,125 +1,68 @@
-<div align="center">
+<a href="https://www.behance.net/gallery/246919799/Portfolio"><img src="./assets/folio/seoul.svg" width="100%" alt="Shakhzod Miraliev — UI/UX Designer and Developer. From Uzbekistan, based in South Korea. View my portfolio on Behance."></a>
 
-<img src="./assets/hero-anime.webp" width="100%" alt="Shakhzod Miraliev — UI/UX Designer and Developer. An original anime illustration of a creative technologist in a night-time Seoul studio." />
+<p align="center">
+<a href="https://www.behance.net/gallery/246919799/Portfolio"><img src="./assets/folio/portfolio.svg" width="32%" alt="Behance portfolio"></a>
+<a href="https://koreanmadie.study/"><img src="./assets/folio/learn.svg" width="32%" alt="Korean with Madie"></a>
+<a href="https://www.ai-gpayments.com/main/"><img src="./assets/folio/work.svg" width="32%" alt="AI G-Payments"></a>
+</p>
 
-<br />
+I’m **Shakhzod (이로운)**. I design interfaces in Figma and write the code that makes them work. At **[AI G-Payments](https://www.ai-gpayments.com/main/)**, I work on **지페**, from the QR menu guests use to the order and sales tools behind the counter.
 
-<a href="https://www.behance.net/gallery/246919799/Portfolio"><img src="./assets/link-portfolio.svg" width="31%" alt="Open my Behance portfolio" /></a>
-<a href="https://koreanmadie.study/"><img src="./assets/link-madie.svg" width="31%" alt="Explore Korean with Madie" /></a>
-<a href="https://www.ai-gpayments.com/main/"><img src="./assets/link-company.svg" width="31%" alt="Visit AI G-Payments" /></a>
+## Selected work
 
-<br /><br />
+[![Korean with Madie — try the interactive Hangul Lab with Komdori](./assets/folio/madie.webp)](https://shakhzodmir.github.io/PROJECT/profile-lab/#madie)
 
-<img src="./assets/hero.svg" width="100%" alt="Shakhzod Miraliev — animated retro sunset banner" />
+**[Build a Korean syllable](https://shakhzodmir.github.io/PROJECT/profile-lab/#madie)** · [Full course](https://koreanmadie.study/) · [Google Play](https://play.google.com/store/apps/details?id=study.koreanmadie.app) · [Source](https://github.com/Shakhzodmir/krwm)
 
-<a href="https://github.com/Shakhzodmir">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=BB9AF7&center=true&vCenter=true&width=760&lines=UI%2FUX+Designer+who+ships+his+own+code;Assistant+Manager+%C2%B7+Dev+Team+%40+AI+G-Payments;Developer+of+Odim+%E2%80%94+rehabilitation+app;Creator+of+Korean+with+Madie;Making+GLOW+%E2%80%94+a+musical+match-3+game;Design+%E2%86%92+Code+%E2%86%92+Store%2C+one+step+at+a+time" alt="typing" />
-</a>
+I built **Korean with Madie** for learners who want explanations in Russian, Uzbek, Kazakh or English. The course includes 99 lessons, listening practice and TOPIK mock exams.
 
-<br />
+[![GLOW — try a five-by-five musical match-three board with original tiles from the game](./assets/folio/glow.webp)](https://shakhzodmir.github.io/PROJECT/profile-lab/#glow)
 
-<img src="./assets/signal.svg" width="100%" alt="My process: think, design, build, ship" />
+**[Play a quick round](https://shakhzodmir.github.io/PROJECT/profile-lab/#glow)** · [Full game](https://shakhzodmir.github.io/game/) · [Source](https://github.com/Shakhzodmir/game)
 
-</div>
+In **GLOW**, every match plays a note. As you restore the town, new instruments join the soundtrack. I built the full game in Defold and Lua.
 
-## 01 / Character file
+[![AION — switch between transport, weather, news and culture on a smart bus stop](./assets/folio/aion.webp)](https://shakhzodmir.github.io/PROJECT/profile-lab/#aion)
 
-I’m **Shakhzod (이로운)**, a UI/UX designer who brings his own designs to life in code. From Uzbekistan, based in South Korea — building useful products, learning experiences and little playable worlds.
+**[Try the four tabs](https://shakhzodmir.github.io/PROJECT/profile-lab/#aion)** · [Full prototype](https://shakhzodmir.github.io/smartcity/) · [UI kit](https://shakhzodmir.github.io/smartcity/ui-kit.html) · [Source](https://github.com/Shakhzodmir/smartcity)
 
-<img src="./assets/character.svg" width="100%" alt="Assistant Manager in the development team at AI G-Payments. Studying Convergence Design at Inha University Graduate School. Uzbek and Russian native; business English; Korean TOPIK 4." />
+For my master’s project at Inha University, I designed **AION**, a bilingual bus stop kiosk. The prototype uses sample routes and lets you explore the interface with gestures.
 
-At **[AI G-Payments](https://www.ai-gpayments.com/main/)**, I work on **지페**: QR ordering and payments for guests, with menus, orders, sales and PC POS tools for business owners.
+[![Odim — home exercise instructions and progress charts](./assets/folio/odim.webp)](https://posetrack.pages.dev/)
 
-## 02 / Selected work
+**[Explore Odim](https://posetrack.pages.dev/)** · UI/UX, design system and development
 
-### Odim
+I designed separate views for patients and clinicians so they can follow the same rehabilitation plan, from the first exercise to a progress review.
 
-<a href="https://posetrack.pages.dev"><img src="./assets/mission-odim.svg" width="100%" alt="Odim — rehabilitation app. Recovery, connected. Web and Android." /></a>
+[![Gapimiz — speech cards and a visual schedule](./assets/folio/gapimiz.webp)](https://shakhzodmir.github.io/g/)
 
-**Developer · UI/UX & design system**<br />
-A recovery app connecting patients, orthopedists and rehabilitation specialists. Separate workspaces, a shared care flow, and support for Uzbek in Latin and Cyrillic, Russian and English.
+**[Try Gapimiz](https://shakhzodmir.github.io/g/)** · [Source](https://github.com/Shakhzodmir/g)
 
-**[Explore Odim ↗](https://posetrack.pages.dev)**
+**Gapimiz** helps people express a need by tapping a picture. It supports Uzbek and Russian and works offline after the first visit.
 
-### Korean with Madie
+[![Design archive — seven clickable prototypes, including Daladan, Kitchen and Huquq maktabi](./assets/folio/archive.webp)](https://shakhzodmir.github.io/PROJECT/)
 
-<a href="https://koreanmadie.study/"><img src="./assets/mission-madie.svg" width="100%" alt="Korean with Madie — Korean learning platform with 99 lessons and an AI tutor." /></a>
+**[Browse all seven demos](https://shakhzodmir.github.io/PROJECT/)** · [Source](https://github.com/Shakhzodmir/PROJECT)
 
-**Creator · Design & development**<br />
-From Hangul to TOPIK: **8 modules, 99 lessons and 20+ practice games**. An AI tutor, dictionary and translator, with XP, streaks and achievements to keep learning moving.
+Try a grocery marketplace, build a lunch order or explore a language course. The collection brings four mobile apps and three websites from my Figma files into the browser.
 
-**[Visit the platform ↗](https://koreanmadie.study/)** · **[Google Play ↗](https://play.google.com/store/apps/details?id=study.koreanmadie.app)**
+## About me
 
-### GLOW
+I’m an **Assistant Manager** on the development team at AI G-Payments and a **Convergence Design** graduate student at Inha University. I speak Uzbek and Russian natively, use English at work and hold TOPIK level 4 in Korean.
 
-<a href="https://shakhzodmir.github.io/game/"><img src="./assets/mission-glow.svg" width="100%" alt="GLOW — musical match-3 game, built with Defold and Lua. In development." /></a>
+**Design** · Figma, Illustrator, Photoshop, After Effects, Blender<br>
+**Development** · TypeScript, React, Next.js, Tailwind CSS, Node.js, Supabase, Firebase, Cloudflare, Python, C++, Lua, Defold, Android Studio
 
-**In development · Defold & Lua**<br />
-Every match plays a note. Rebuild a town, unlock layers of its soundtrack, and explore **100 levels** with boosters, chests and a shop. Art, sound and music generated through code.
-
-**[Play the web build ↗](https://shakhzodmir.github.io/game/)** · **[View source ↗](https://github.com/Shakhzodmir/game)**
-
-### Smart City Interactive System
-
-<a href="https://shakhzodmir.github.io/smartcity/"><img src="./assets/mission-city.svg" width="100%" alt="Smart City Interactive System — master's thesis at Inha University. City services in four interface languages." /></a>
-
-**Master’s thesis · UX design & development**<br />
-Bus and metro tracking, traffic, weather, news and culture in one interface. Search, an emergency panel and **four interface languages**, designed for a connected city.
-
-**[Open the live demo ↗](https://shakhzodmir.github.io/smartcity/)** · **[View source ↗](https://github.com/Shakhzodmir/smartcity)**
-
-### Other projects
-
-<a href="https://shakhzodmir.github.io/PROJECT/"><img src="./assets/mission-archive.svg" width="100%" alt="Other projects — seven earlier designs as clickable demos: Daladan, Kitchen, CEFR center, Huquq maktabi, Amal IT, Let's travel and O'quv markazi." /></a>
-
-**Earlier work · UI/UX design**<br />
-Four mobile apps and three websites from my Figma files, gathered in one place as clickable demos.
-
-**[Open all demos ↗](https://shakhzodmir.github.io/PROJECT/)** · **[View source ↗](https://github.com/Shakhzodmir/PROJECT)**
-
-## 03 / Toolkit
-
-<img src="./assets/toolkit.svg" width="100%" alt="Design: Figma, Illustrator, Photoshop, After Effects, Blender. Code: TypeScript, React, Next.js, Tailwind, Node.js, Supabase, Firebase, Cloudflare, Lua, Defold, Python, C++, Android Studio." />
-
-**What I make:** web and mobile interfaces · design systems · brand identities · motion graphics · products that work beyond the mockup.
-
-### 🎨 Design
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae,blender&theme=dark" alt="design tools" />
-
-</div>
-
-UI/UX for web and mobile · brand identity and logo · motion graphics · [Behance portfolio](https://www.behance.net/gallery/246919799/Portfolio)
-
-### 🛠️ Code
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind&theme=dark" alt="web stack" />
-
-<img src="https://skillicons.dev/icons?i=supabase,firebase,cloudflare,androidstudio,py,cpp,git,vscode&theme=dark" alt="more stack" />
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🐍 Designer
-
-<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/designer-snake-dark.svg" />
-  <img src="./assets/designer-snake.svg" width="100%" alt="An animated purple snake eating the green letters DESIGNER, drawn in contribution-style squares." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/designer-snake-dark.svg">
+  <img src="./assets/designer-snake.svg" width="100%" alt="A purple snake traces the word DESIGNER on a contribution grid.">
 </picture>
-</div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<details>
+<summary><b>GitHub activity and languages</b></summary>
 
-## 04 / Activity
+<img src="./assets/dashboard.svg" width="100%" alt="GitHub activity over the previous twelve months and languages used in public repositories.">
 
-<img src="./assets/dashboard.svg" width="100%" alt="GitHub public activity: contribution history, current and longest streaks, public repositories and language distribution. Refreshed daily." />
+</details>
 
-<br />
-
-<a href="https://www.behance.net/gallery/246919799/Portfolio"><img src="./assets/endcard.svg" width="100%" alt="One step at a time. 一歩ずつ. From the first sketch to the final build. Explore my portfolio on Behance." /></a>
+[View my design portfolio on Behance ↗](https://www.behance.net/gallery/246919799/Portfolio)

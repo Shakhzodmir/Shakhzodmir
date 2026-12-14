@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="70" viewBox="0 0 360 70" role="img"><title>Behance</title>
+<rect x="1" y="1" width="358" height="68" rx="14" fill="#0c1221" stroke="#2b3652" stroke-width="2"/>
+<g fill="none" stroke="#c7aaff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 25h9a5 5 0 0 1 0 10h-9v-10m0 10h10a5 5 0 0 1 0 10H20V35m20 4h12a6 6 0 1 0-12 0q0 10 11 5m-10-17h9"/><path d="M317 43l16-16m-15 0h15v15"/></g>
+<text x="69" y="43" fill="#f4f6ff" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="bold">Behance</text>
+</svg>

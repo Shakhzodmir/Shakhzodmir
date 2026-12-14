@@ -1,65 +1,22 @@
-# Anime × IT profile
+# Profile design
 
-The profile is a small visual story: a night-time Seoul studio, a character file,
-four project missions, a toolkit and a public activity signal. All identity,
-education, employment and project facts come from the previous profile README.
-Project covers are editorial vector illustrations, rather than app screenshots.
+The profile uses a single rainy Seoul illustration. The name, role and location are part of the new artwork. The inline WebP inside `assets/folio/seoul.svg` is a redrawing of the previous cover based on the owner's reference. A clipped SVG layer adds rain over the window, with separate glints on the lights. The motion respects reduced-motion preferences. The three navigation images are local SVGs.
 
-## Palette
+## Screens and art
 
-| Role | Colour |
-| --- | --- |
-| Ink | `#090D1B` |
-| Panel | `#101728` |
-| Border | `#253149` |
-| Text | `#F1F4FF` |
-| Secondary text | `#9CAAC3` |
-| Cyan | `#66E3ED` |
-| Lavender | `#B8A2FF` |
-| Coral | `#FF879D` |
+The project cards are 1920 × 816 WebP compositions. Each combines the project's own screens with a title and a link label. Preserve the aspect ratio of each screen when replacing it. Keep the text equivalent and the destination in README.md up to date.
+
+| Card | Public source | Artwork |
+| --- | --- | --- |
+| Korean with Madie | [krwm](https://github.com/Shakhzodmir/krwm/tree/24b736c/.github/readme) | Home, Hangul Lab and the Komdori character from assets/bear2.webp |
+| GLOW | [game](https://github.com/Shakhzodmir/game/tree/eb4f051/docs/media) | Board cascade, concert, original game logo and pieces |
+| AION | [smartcity](https://github.com/Shakhzodmir/smartcity/tree/8aa8fec/docs/screens) | Weather, transit and culture screenshots |
+| Odim | [Public product page](https://posetrack.pages.dev/) | Public exercise and progress examples from /home/ekran-segodnya.webp and /home/ekran-progress.webp, plus the site favicon |
+| Gapimiz | [g](https://github.com/Shakhzodmir/g/tree/76ae723/docs/screens) | Home, My Day and public/icons/icon-512.png |
+| Design archive | [PROJECT](https://github.com/Shakhzodmir/PROJECT/tree/f00bba2/assets/hub) | Daladan, Kitchen and Huquq maktabi |
+
+The first three cards link to small, standalone previews under [profile-lab](https://github.com/Shakhzodmir/PROJECT/tree/main/profile-lab). Each full product is linked separately. The preview page uses the URL fragment to select madie, glow or aion.
 
 ## Maintenance
 
-```sh
-python scripts/profile_art.py       # Rebuild the 12 small SVG illustrations
-python scripts/build.py             # Fetch public GitHub data and rebuild activity
-python scripts/build.py --offline   # Rebuild from the last successful snapshot
-python scripts/build.py --static    # Disable decorative motion in the dashboard
-python scripts/snake.py assets      # Rebuild the decorative DESIGNER snake
-```
-
-The daily workflow only stages `dashboard.svg` and `activity.json`. It cannot
-overwrite the anime cover or the project illustrations. A failed network request
-or an unrecognized contribution calendar leaves the previous data intact.
-Language percentages use all public non-fork repository language bytes; the top
-five are shown and the remainder is stated separately. Streaks use Asia/Seoul.
-
-The README keeps the anime cover first, followed by the restored retro banner
-and original typing animation. The original Design and Code icon rows complement
-the new toolkit card. The green DESIGNER letters and purple snake are visible
-as their own section. The typing animation uses readme-typing-svg.demolab.com;
-the original tool icons use skillicons.dev. The new artwork and activity dashboard
-remain repository-owned assets. No custom GitHub CSS or JavaScript is required.
-Image alt text preserves meaning when graphics cannot be loaded.
-
-## Hero artwork source
-
-`assets/hero-anime.webp` is an original image generated with the built-in image
-generation tool, then encoded as WebP without changing its composition. There
-is no third-party anime character or borrowed character artwork.
-
-Prompt summary:
-
-> Premium anime × IT GitHub profile cover, wide landscape 2.4:1. Original young
-> adult male creative technologist, short tousled dark hair, dark technical jacket,
-> cyan stylus, beautiful workstation on the right. Huge window overlooking rainy
-> futuristic Seoul at blue hour, cinematic cel shading and painterly background.
-> Left 55% calm ink-indigo negative space. Exact large white typography:
-> DESIGN × CODE / SHAKHZOD / MIRALIEV / UI/UX Designer & Developer.
-> Bottom left: UZBEKISTAN → SOUTH KOREA. Generous margins. Ink #090D1B,
-> lavender #B8A2FF, cyan #66E3ED, coral #FF879D. Restrained atmospheric
-> rim lighting, subtle film texture. Unique adult character, no franchise
-> character, logo, watermark, weapons, crowded ads, fake code or excessive bloom.
-
-The restored `hero.svg` and `divider.svg` are referenced by the README. They
-are not regenerated by the daily activity workflow.
+The existing activity workflow updates only assets/dashboard.svg and assets/activity.json. Run `python scripts/build.py --offline` to render the last snapshot. Run `python scripts/snake.py assets` to rebuild the DESIGNER word animation. The older artwork and its renderer remain available for reference. They do not overwrite files under assets/folio.
