@@ -128,6 +128,19 @@ def mission(kind,number,title,subtitle,tags,accent):
         b+='</g>'+star(1101,89,accent,14)
     save(f"mission-{kind}.svg",1200,350,f"{title}: {' '.join(subtitle)}. {' · '.join(tags)}.",b,accent)
 
+def archive():
+    """One card for all earlier design work, so it does not compete with the missions."""
+    b=f'<ellipse cx="920" cy="175" rx="340" ry="280" fill="url(#halo)"/><path d="M620 1 564 349" stroke="{LINE}"/>'
+    b+=text(36,45,"ARCHIVE",16,LILAC,600,True)
+    b+=text(36,120,"Other",56,WHITE,750)+text(36,183,"projects",56,WHITE,750)
+    for i,line in enumerate(["Earlier design work,","now clickable."]): b+=text(39,222+i*27,line,21,MUTED)
+    b+=chip(36,283,"7 PROJECTS",LILAC)+chip(186,283,"FIGMA → DEMO",LILAC)
+    for x,heading,names in [(668,"MOBILE APPS",["Daladan","Kitchen","CEFR center","Huquq maktabi"]),
+                            (920,"WEBSITES",["Amal IT","Let's travel","O'quv markazi"])]:
+        b+=text(x,77,heading,14,MUTED,500,True)
+        for i,name in enumerate(names): b+=chip(x,98+i*48,name,WHITE,236)
+    save("mission-archive.svg",1200,350,"Other projects: earlier design work, now clickable. Mobile apps: Daladan, Kitchen, CEFR center, Huquq maktabi. Websites: Amal IT, Let's travel, O'quv markazi.",b,LILAC)
+
 def toolkit():
     b=text(36,45,"03 / LOADOUT",16,CYAN,600,True)+text(36,100,"Design arsenal",30,WHITE,650)+text(542,100,"Build arsenal",30,WHITE,650)
     b+=f'<path d="M506 78 V260" stroke="{LINE}"/>'
@@ -156,10 +169,11 @@ def main():
     mission("madie","02","Korean with Madie",["A new language.","A world of possibilities."],["99 LESSONS","AI TUTOR"],LILAC)
     mission("glow","03","GLOW",["Match the notes.","Bring the city back to life."],["MUSICAL MATCH-3","DEFOLD + LUA"],CORAL)
     mission("city","04","SMART CITY",["A city of information.","One connected interface."],["MASTER’S THESIS","4 LANGUAGES"],CYAN)
+    archive()
     toolkit()
     footer()
     links()
-    print("Generated 11 standalone SVG assets")
+    print("Generated 12 standalone SVG assets")
 
 if __name__=="__main__":
     main()

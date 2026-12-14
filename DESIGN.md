@@ -21,7 +21,7 @@ Project covers are editorial vector illustrations, rather than app screenshots.
 ## Maintenance
 
 ```sh
-python scripts/profile_art.py       # Rebuild the 11 small SVG illustrations
+python scripts/profile_art.py       # Rebuild the 12 small SVG illustrations
 python scripts/build.py             # Fetch public GitHub data and rebuild activity
 python scripts/build.py --offline   # Rebuild from the last successful snapshot
 python scripts/build.py --static    # Disable decorative motion in the dashboard

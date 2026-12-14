@@ -68,6 +68,15 @@ Bus and metro tracking, traffic, weather, news and culture in one interface. Sea
 
 **[Open the live demo ↗](https://shakhzodmir.github.io/smartcity/)** · **[View source ↗](https://github.com/Shakhzodmir/smartcity)**
 
+### Other projects
+
+<a href="https://shakhzodmir.github.io/PROJECT/"><img src="./assets/mission-archive.svg" width="100%" alt="Other projects — seven earlier designs as clickable demos: Daladan, Kitchen, CEFR center, Huquq maktabi, Amal IT, Let's travel and O'quv markazi." /></a>
+
+**Earlier work · UI/UX design**<br />
+Four mobile apps and three websites from my Figma files, gathered in one place as clickable demos.
+
+**[Open all demos ↗](https://shakhzodmir.github.io/PROJECT/)** · **[View source ↗](https://github.com/Shakhzodmir/PROJECT)**
+
 ## 03 / Toolkit
 
 <img src="./assets/toolkit.svg" width="100%" alt="Design: Figma, Illustrator, Photoshop, After Effects, Blender. Code: TypeScript, React, Next.js, Tailwind, Node.js, Supabase, Firebase, Cloudflare, Lua, Defold, Python, C++, Android Studio." />
