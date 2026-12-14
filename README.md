@@ -72,10 +72,16 @@ UI/UX for web and mobile · brand identity and logo · motion graphics · [Behan
 <img src="https://skillicons.dev/icons?i=supabase,firebase,cloudflare,androidstudio,py,cpp,git,vscode&theme=dark" alt="Supabase, Firebase, Cloudflare, Android Studio, Python, C++, Git, VS Code">
 </p>
 
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## 🐍 Designer
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/designer-snake-dark.svg">
   <img src="./assets/designer-snake.svg" width="100%" alt="A purple snake traces the word DESIGNER on a contribution grid.">
 </picture>
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 <details>
 <summary><b>GitHub activity and languages</b></summary>
